@@ -1,0 +1,39 @@
+{
+	"manifest_version": 3,
+	"name": "Universal Audio Compressor",
+	"version": "1.0.0",
+	"description": "Adds an optional dynamic range audio compressor and gain control to <video> elements on any website, via the Web Audio API.",
+	"permissions": ["storage"],
+	"action": {
+		"default_popup": "popup/popup.html",
+		"default_title": "Audio Compressor"
+	},
+	"background": {
+		"service_worker": "background.js",
+		"scripts": ["background.js"]
+	},
+	"content_scripts": [
+		{
+			"matches": ["<all_urls>"],
+			"js": ["content/compressor.js", "content/content-script.js"],
+			"css": ["content/ui.css"],
+			"run_at": "document_idle",
+			"all_frames": true
+		}
+	],
+	"commands": {
+		"toggle-compressor": {
+			"suggested_key": {
+				"default": "Ctrl+Shift+Y",
+				"mac": "Command+Shift+Y"
+			},
+			"description": "Toggle the audio compressor for videos on this page"
+		}
+	},
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "universal-audio-compressor@local",
+			"strict_min_version": "109.0"
+		}
+	}
+}

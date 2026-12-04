@@ -1,0 +1,26 @@
+.ac-overlay {
+	z-index: 2147483647;
+	pointer-events: none;
+}
+
+.ac-toggle-btn {
+	pointer-events: auto;
+	font: 600 11px/1 system-ui, sans-serif;
+	color: #fff;
+	background: rgba(0, 0, 0, 0.55);
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	border-radius: 4px;
+	padding: 4px 6px;
+	cursor: pointer;
+	opacity: 0.55;
+	transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.ac-toggle-btn:hover {
+	opacity: 1;
+}
+
+.ac-overlay.ac-active .ac-toggle-btn {
+	background: rgba(34, 139, 34, 0.85);
+	opacity: 0.9;
+}
