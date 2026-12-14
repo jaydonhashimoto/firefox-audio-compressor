@@ -28,8 +28,13 @@
 	const MIN_HEIGHT = 45;
 
 	chrome.storage.sync.get('acSettings', data => {
-		if (data && data.acSettings)
-			currentSettings = { ...DEFAULT_SETTINGS, ...data.acSettings };
+		if (!data || !data.acSettings)
+			return;
+		currentSettings = { ...DEFAULT_SETTINGS, ...data.acSettings };
+		// Storage reads are async, so videos found before this callback
+		// were created with the defaults - give them the saved settings.
+		for (const entry of tracked.values())
+			entry.engine.updateSettings(currentSettings);
 	});
 
 	chrome.storage.onChanged.addListener((changes, area) => {

@@ -18,7 +18,6 @@
 		}
 	},
 	"background": {
-		"service_worker": "background.js",
 		"scripts": ["background.js"]
 	},
 	"content_scripts": [
@@ -42,7 +41,10 @@
 	"browser_specific_settings": {
 		"gecko": {
 			"id": "{8036fd41-0f24-41e0-8301-5a7d6af88923}",
-			"strict_min_version": "109.0"
+			"strict_min_version": "109.0",
+			"data_collection_permissions": {
+				"required": ["none"]
+			}
 		}
 	}
 }

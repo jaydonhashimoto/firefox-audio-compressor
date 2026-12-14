@@ -1,8 +1,8 @@
 # Universal Audio Compressor
 
-A Manifest V3 browser extension that adds an optional dynamic-range audio
+A Firefox extension (Manifest V3) that adds an optional dynamic-range audio
 compressor (and gain/makeup-volume control) to `<video>` elements on any
-website, using the Web Audio API.
+website, using the Web Audio API. It collects no data.
 
 ## Origin
 
@@ -14,12 +14,13 @@ Salvato LLC, licensed under the Apache License 2.0 (see `LICENSE`). It has
 been rewritten here to operate on any `<video>` element in the page instead
 of Twitch's React player internals, so it isn't tied to Twitch.
 
-## Install (unpacked, for development/personal use)
+## Install (temporary, for development)
 
-1. Open `chrome://extensions` (or `edge://extensions`, or
-   `about:debugging#/runtime/this-firefox` in Firefox).
-2. Enable "Developer mode".
-3. Click "Load unpacked" and select this folder.
+1. Open `about:debugging#/runtime/this-firefox` in Firefox.
+2. Click "Load Temporary Add-on…" and select `manifest.json` in this folder.
+
+Temporary add-ons are removed when Firefox restarts. A permanent install
+needs a build signed by Mozilla (via addons.mozilla.org).
 
 ## Usage
 
@@ -30,7 +31,8 @@ of Twitch's React player internals, so it isn't tied to Twitch.
   `Ctrl+Shift+Y` / `Cmd+Shift+Y`) and sliders for Threshold, Knee, Ratio,
   Attack, Release, and optional makeup Gain. Changes apply live to every
   tab currently using the compressor.
-- Settings are synced via `chrome.storage.sync`.
+- Settings are stored with `storage.sync`, so they follow you across
+  devices if Firefox Sync is on.
 
 ## Known limitation: cross-origin video
 
