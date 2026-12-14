@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+	<!-- Source for the PNG icons. Sound-level bars pressed flat between two
+	     inward arrows: the loud parts are squeezed down toward the quiet ones. -->
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#6d4aff"/>
+			<stop offset="1" stop-color="#14a8c9"/>
+		</linearGradient>
+	</defs>
+	<rect width="128" height="128" rx="28" fill="url(#bg)"/>
+	<g fill="#fff">
+		<rect x="20" y="50" width="13" height="28" rx="6.5"/>
+		<rect x="38.5" y="40" width="13" height="48" rx="6.5"/>
+		<rect x="57.5" y="40" width="13" height="48" rx="6.5"/>
+		<rect x="76.5" y="40" width="13" height="48" rx="6.5"/>
+		<rect x="95" y="50" width="13" height="28" rx="6.5"/>
+	</g>
+	<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M48 13 L64 26 L80 13"/>
+		<path d="M48 115 L64 102 L80 115"/>
+	</g>
+</svg>

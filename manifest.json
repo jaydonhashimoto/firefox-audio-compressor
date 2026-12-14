@@ -4,9 +4,18 @@
 	"version": "1.0.0",
 	"description": "Adds an optional dynamic range audio compressor and gain control to <video> elements on any website, via the Web Audio API.",
 	"permissions": ["storage"],
+	"icons": {
+		"48": "icons/icon-48.png",
+		"96": "icons/icon-96.png",
+		"128": "icons/icon-128.png"
+	},
 	"action": {
 		"default_popup": "popup/popup.html",
-		"default_title": "Audio Compressor"
+		"default_title": "Audio Compressor",
+		"default_icon": {
+			"16": "icons/icon-16.png",
+			"32": "icons/icon-32.png"
+		}
 	},
 	"background": {
 		"service_worker": "background.js",
