@@ -41,7 +41,7 @@
 	},
 	"browser_specific_settings": {
 		"gecko": {
-			"id": "universal-audio-compressor@local",
+			"id": "{8036fd41-0f24-41e0-8301-5a7d6af88923}",
 			"strict_min_version": "109.0"
 		}
 	}
